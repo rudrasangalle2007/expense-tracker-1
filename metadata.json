@@ -1,0 +1,5 @@
+{
+  "name": "Copy of ExpensePilot - Personal Expense Tracker",
+  "description": "A personal expense-tracking web application that allows users to enter spend transactions and view visualizations of where their monthly income is going via charts and detailed reports.",
+  "requestFramePermissions": []
+}
